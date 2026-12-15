@@ -22,16 +22,15 @@ export function Header() {
     <header className="site-header">
       <div className="wrap">
         <Link href="/" className="brand" onClick={() => setOpen(false)}>
-          <Image
-            src="/images/assets/original-logo.jpg"
-            alt="Candlewood Carpentry logo"
-            width={240}
-            height={240}
-            style={{ borderRadius: 12, objectFit: "contain" }}
-            priority
-          />
-          <span>
-            <span className="brand-name">Candlewood Carpentry</span>
+          <span className="brand-logo-stack">
+            <Image
+              src="/images/assets/original-logo.jpg"
+              alt="Candlewood Carpentry logo"
+              width={240}
+              height={240}
+              style={{ borderRadius: 12, objectFit: "contain" }}
+              priority
+            />
             <span className="brand-tag">Carpentry · Painting · Renovations</span>
           </span>
         </Link>
