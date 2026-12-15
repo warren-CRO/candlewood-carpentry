@@ -18,7 +18,7 @@ export function Footer() {
           <div>
             <div className="footer-brand">
               <Image
-                src="/images/assets/logo-badge.png"
+                src="/images/assets/original-logo.jpg"
                 alt=""
                 width={56}
                 height={56}

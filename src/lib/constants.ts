@@ -1,7 +1,7 @@
 export const PHONE = "(203) 470-7424";
 export const PHONE_HREF = "tel:+12034707424";
 export const SMS_HREF = "sms:+12034707424";
-export const EMAIL = "cworthy4@charter.net";
+export const EMAIL = "chad@candlewoodcarpentryllc.com";
 export const OWNER = "Chad Colesworthy";
 export const COMPANY = "Candlewood Carpentry LLC";
 

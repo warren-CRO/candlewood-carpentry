@@ -146,11 +146,12 @@ export default function Home() {
       <section className="section">
         <div className="wrap split">
           <Image
-            src="/images/assets/logo-badge.png"
+            src="/images/assets/original-logo.jpg"
             alt="Candlewood Carpentry badge showing a carpenter on a water ski"
             width={400}
             height={400}
             className="badge-big"
+            style={{ borderRadius: 16, objectFit: "contain" }}
           />
           <div>
             <p className="eyebrow">Meet Chad</p>

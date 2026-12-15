@@ -3,7 +3,7 @@ export const COMPANY = {
   owner: "Chad Colesworthy",
   address: "Sherman, CT 06784",
   phone: "(203) 470-7424",
-  email: "chad@candlewoodcarpentry.com",
+  email: "chad@candlewoodcarpentryllc.com",
   license: "",
 } as const;
 

@@ -23,10 +23,11 @@ export function Header() {
       <div className="wrap">
         <Link href="/" className="brand" onClick={() => setOpen(false)}>
           <Image
-            src="/images/assets/logo-badge.png"
+            src="/images/assets/original-logo.jpg"
             alt="Candlewood Carpentry logo"
             width={68}
             height={68}
+            style={{ borderRadius: 8, objectFit: "contain" }}
             priority
           />
           <span>

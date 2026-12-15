@@ -63,7 +63,7 @@ const schemaOrg = {
   description:
     "Renovations, kitchen and bath remodels, decks, interior and exterior painting, and general carpentry serving the Candlewood Lake area in western Connecticut.",
   url: SITE_URL,
-  logo: `${SITE_URL}/images/assets/logo-badge.png`,
+  logo: `${SITE_URL}/images/assets/original-logo.jpg`,
   image: `${SITE_URL}/images/og-image.png`,
   telephone: PHONE,
   email: EMAIL,
