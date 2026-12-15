@@ -25,9 +25,9 @@ export function Header() {
           <Image
             src="/images/assets/original-logo.jpg"
             alt="Candlewood Carpentry logo"
-            width={140}
-            height={140}
-            style={{ borderRadius: 10, objectFit: "contain" }}
+            width={240}
+            height={240}
+            style={{ borderRadius: 12, objectFit: "contain" }}
             priority
           />
           <span>
