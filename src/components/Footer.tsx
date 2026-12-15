@@ -20,8 +20,9 @@ export function Footer() {
               <Image
                 src="/images/assets/original-logo.jpg"
                 alt=""
-                width={56}
-                height={56}
+                width={100}
+                height={100}
+                style={{ borderRadius: 8, objectFit: "contain" }}
               />
               <span>Candlewood Carpentry</span>
             </div>
