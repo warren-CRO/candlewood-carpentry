@@ -13,10 +13,10 @@ const FOLLOWUP_1_DELAY_MS = 30 * 60 * 1000; // 30 minutes
 const FOLLOWUP_2_DELAY_MS = 2 * 60 * 60 * 1000; // 2 hours
 
 const FOLLOWUP_1_MSG =
-  "Hey, this is Candlewood Carpentry following up — Chad got your message and is wrapping up a job. He'll give you a call shortly. If you need something sooner, reply here.";
+  "Hey, this is Candlewood Carpentry. Chad's finishing up on a job site and will call you back shortly. While you wait — if you can text back what you're looking to get done (and photos help too), he can hit the ground running when he calls.";
 
 const FOLLOWUP_2_MSG =
-  "Hi again from Candlewood Carpentry — just wanted to make sure you're taken care of. Chad plans to reach out today. If your project is urgent, give us a call at (203) 470-7424 and we'll get you on the schedule.";
+  "Following up from Candlewood Carpentry — Chad's planning to connect with you today. He books up fast so we want to make sure you don't slip through the cracks. If you'd rather not wait, call him direct at (203) 470-7424.";
 
 const ghlHeaders = {
   Authorization: `Bearer ${GHL_API_KEY}`,
